@@ -1,0 +1,3 @@
+Capstone projects are hosted on GitHub for teamwork and version management. Using a public repository also means the developer will document how user security issues are handled during the programming process. An attacker can read the project source code if public storage is used. Any bugs made during development will be easier to discover and exploit.
+
+For business security, capstone customers might use a private repository to avoid this risk.
